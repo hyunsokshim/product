@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공장통닷컴 | 대한민국 대표 공장·창고·산업용 부동산 플랫폼</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Pretendard & Inter -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#0f172a',
+                        },
+                        accent: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- 상단 내비게이션 바 -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- 로고 -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 bg-brand-700 rounded-xl flex items-center justify-center text-white shadow-md group-hover:bg-brand-600 transition-colors">
+                        <i class="fa-solid fa-industry text-lg"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-extrabold tracking-tight text-slate-900">공장통<span class="text-brand-600">닷컴</span></span>
+                        <span class="text-[11px] font-medium text-slate-500 -mt-1 tracking-wider">INDUSTRIAL REAL ESTATE</span>
+                    </div>
+                </a>
+
+                <!-- 데스크톱 메뉴 -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">회사소개</a>
+                    <a href="#services" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">핵심서비스</a>
+                    <a href="#network" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">전국 네트워크</a>
+                    <a href="#process" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">진행절차</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white text-sm font-semibold rounded-xl shadow-sm transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-headset"></i> 무료 매물상담
+                    </a>
+                </nav>
+
+                <!-- 모바일 메뉴 버튼 -->
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none" aria-label="메뉴 열기">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- 모바일 드롭다운 메뉴 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#about" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">회사소개</a>
+            <a href="#services" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">핵심서비스</a>
+            <a href="#network" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">전국 네트워크</a>
+            <a href="#process" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">진행절차</a>
+            <a href="#contact" class="block px-4 py-3 mt-2 text-center rounded-xl text-base font-bold bg-brand-700 text-white">무료 매물상담 신청</a>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-slate-900">
+        <!-- 배경 이미지 및 오버레이 -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=80" 
+                 onerror="this.src='https://placehold.co/1920x1080/0f172a/334155?text=GONGJANGTONG+INDUSTRIAL'" 
+                 alt="현대식 물류센터 및 산업단지 전경" 
+                 class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-slate-900/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs sm:text-sm font-semibold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
+                    <p style="color: #ffffff;">대한민국 산업용 부동산 데이터 플랫폼 1위</p>
+                </div>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+                    공장과 창고를 연결하는<br>
+                    가장 스마트한 기준, <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-300">공장통닷컴</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-10 max-w-2xl">
+                    반월·시화 국가산업단지부터 전국 주요 물류 거점까지. 검증된 실매물 데이터와 15년 이상 경력의 산업부동산 전문 컨설턴트가 기업의 성공적인 입지 선정을 원스톱으로 지원합니다.
+                </p>
+
+                <!-- 빠른 매물 조건 검색 위젯 -->
+                <div class="bg-white p-3 sm:p-4 rounded-2xl shadow-2xl border border-slate-200/20">
+                    <form id="quick-search-form" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                        <div class="relative">
+                            <label class="block text-[11px] font-bold text-slate-400 uppercase px-3 pt-1">매물 유형</label>
+                            <select id="search-type" class="w-full px-3 py-2 text-sm font-bold text-slate-800 bg-transparent focus:outline-none">
+                                <option value="공장 매매/임대">공장 매매·임대</option>
+                                <option value="물류창고">물류·일반창고</option>
+                                <option value="지식산업센터">지식산업센터</option>
+                                <option value="공장용지/토지">공장용지·산업토지</option>
+                            </select>
+                        </div>
+                        <div class="relative sm:border-l border-slate-200">
+                            <label class="block text-[11px] font-bold text-slate-400 uppercase px-3 pt-1">희망 권역</label>
+                            <select id="search-region" class="w-full px-3 py-2 text-sm font-bold text-slate-800 bg-transparent focus:outline-none">
+                                <option value="안산/시흥 (반월·시화)">안산·시흥 (반월·시화)</option>
+                                <option value="화성/평택/오산">화성·평택·오산</option>
+                                <option value="인천/김포/부천">인천·김포·부천</option>
+                                <option value="용인/이천/광주">용인·이천·광주</option>
+                                <option value="충청/영남/기타권역">충청·영남·기타권역</option>
+                            </select>
+                        </div>
+                        <div class="relative sm:border-l border-slate-200">
+                            <label class="block text-[11px] font-bold text-slate-400 uppercase px-3 pt-1">필요 면적</label>
+                            <select id="search-area" class="w-full px-3 py-2 text-sm font-bold text-slate-800 bg-transparent focus:outline-none">
+                                <option value="100평 미만">100평 미만 (소형)</option>
+                                <option value="100평 ~ 300평">100평 ~ 300평</option>
+                                <option value="300평 ~ 1,000평">300평 ~ 1,000평</option>
+                                <option value="1,000평 이상">1,000평 이상 (대형)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 px-6 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass"></i> 맞춤 매물 요청
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 핵심 지표 (Stats) 섹션 -->
+    <section class="relative z-20 -mt-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-10 grid grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="text-center lg:border-r border-slate-100">
+                <p class="text-xs sm:text-sm font-semibold text-slate-500 mb-1">누적 등록 실매물</p>
+                <p class="text-2xl sm:text-4xl font-extrabold text-brand-700">18,500<span class="text-lg font-bold text-slate-700">+ 건</span></p>
+            </div>
+            <div class="text-center lg:border-r border-slate-100">
+                <p class="text-xs sm:text-sm font-semibold text-slate-500 mb-1">누적 기업 매칭 성사</p>
+                <p class="text-2xl sm:text-4xl font-extrabold text-slate-900">4,200<span class="text-lg font-bold text-slate-700">+ 사</span></p>
+            </div>
+            <div class="text-center lg:border-r border-slate-100">
+                <p class="text-xs sm:text-sm font-semibold text-slate-500 mb-1">전국 협력 공인중개망</p>
+                <p class="text-2xl sm:text-4xl font-extrabold text-slate-900">320<span class="text-lg font-bold text-slate-700">+ 개소</span></p>
+            </div>
+            <div class="text-center">
+                <p class="text-xs sm:text-sm font-semibold text-slate-500 mb-1">고객 만족도 및 재계약률</p>
+                <p class="text-2xl sm:text-4xl font-extrabold text-accent-600">98.4<span class="text-lg font-bold text-slate-700">%</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 회사소개 (About Us) 섹션 -->
+    <section id="about" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- 좌측 이미지 그리드 -->
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="relative rounded-2xl overflow-hidden shadow-lg aspect-video">
+                        <img src="https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1200&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/1e293b/ffffff?text=SMART+FACTORY+LOGISTICS'" 
+                             alt="현대화 공장 내부 시설" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 bg-slate-900/85 backdrop-blur-sm text-white px-4 py-2 rounded-xl text-xs font-semibold">
+                            <i class="fa-solid fa-check-circle text-brand-400 mr-1.5"></i> 현장 실사 기반 100% 검증 매물 시스템
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-brand-900 text-white p-6 rounded-2xl shadow-md">
+                            <i class="fa-solid fa-shield-halved text-2xl text-brand-400 mb-3"></i>
+                            <h3 class="font-bold text-lg mb-1">투명한 권리·인허가 분석</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">용도지역, 건폐율, 전력용량, 오폐수 및 환경 인허가까지 사전에 철저히 검토합니다.</p>
+                        </div>
+                        <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                            <i class="fa-solid fa-handshake-angle text-2xl text-brand-600 mb-3"></i>
+                            <h3 class="font-bold text-lg text-slate-900 mb-1">정책자금·세무 연계</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">중소기업 정책자금, 시설자금 대출 및 취득세 감면 혜택을 원스톱으로 안내합니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 우측 회사 비전 설명 -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-sm font-bold text-brand-600 tracking-wider uppercase">ABOUT GONGJANGTONG</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        제조와 물류 현장의 가치를 아는<br>
+                        <span class="text-brand-700">산업부동산 전문 파트너</span>
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        공장통닷컴은 정보의 비대칭이 심했던 기존 산업용 부동산 시장의 한계를 혁신하기 위해 탄생했습니다. 단순한 중개를 넘어 기업의 업종 특성, 물류 동선, 호이스트·전력 설비 스펙, 향후 자산 가치 상승 여력까지 종합적으로 분석합니다.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        수도권 핵심 산업단지(반월·시화·남동·화성·평택)에 구축된 직영 네트워크와 빅데이터 분석 시스템을 통해 귀사의 비즈니스 성장에 최적화된 공간을 가장 빠르고 안전하게 찾아드립니다.
+                    </p>
+
+                    <div class="pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">정밀 스펙 필터링</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">동력(kW), 층고, 호이스트(톤), 대형차량 진입 여부 정밀 매칭</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-file-contract"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">원스톱 인허가 컨설팅</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">공장등록, 환경인허가, 산업단지 입주계약 대행 지원</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 핵심 서비스 (Core Services) 섹션 -->
+    <section id="services" class="py-20 bg-slate-100/80 border-y border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sm font-bold text-brand-600 tracking-wider uppercase">CORE SERVICES</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">기업 맞춤형 산업부동산 솔루션</h2>
+                <p class="text-slate-600 text-sm sm:text-base">매입·임차부터 자산 매각, 신축 부지 개발까지 기업 생애주기에 맞춘 전문 서비스를 제공합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 카드 1 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/70 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">공장 매매·임대 중개</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        국가산업단지 및 일반산업단지 내 제조공장, 위험물·특수업종 허가 공장의 신속한 매매 및 임대차를 지원합니다.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-100 pt-4">
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>전력·호이스트·층고 맞춤형 검색</li>
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>산업단지 입주적격 여부 사전검토</li>
+                    </ul>
+                </div>
+
+                <!-- 카드 2 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/70 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-warehouse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">물류센터·창고 솔루션</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        상온·저온 물류창고, 도크(Dock) 접안 시설, 윙바디 및 트레일러 진출입이 원활한 대형 물류 거점을 연결합니다.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-100 pt-4">
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>IC 인접 물류 최적 입지 분석</li>
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>단기 보관 및 장기 임차 조건 조율</li>
+                    </ul>
+                </div>
+
+                <!-- 카드 3 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/70 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">지식산업센터 분양·전매</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        드라이브인(Drive-in) 시스템, 도어투도어(Door-to-Door) 호실 등 제조형·업무형 지식산업센터를 비교 분석합니다.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-100 pt-4">
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>취득세·재산세 감면 혜택 안내</li>
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>최대 80% 정책자금 대출 연계</li>
+                    </ul>
+                </div>
+
+                <!-- 카드 4 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/70 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-colors flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">공장용지 개발·자산매각</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        사옥 및 공장 신축을 위한 계획관리지역·산업단지 부지 매입부터 보유 부동산의 고가 매각 컨설팅까지 수행합니다.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-100 pt-4">
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>건축 인허가·토목 수지분석</li>
+                        <li><i class="fa-solid fa-check text-brand-600 mr-1.5"></i>비공개 기업 매각(M&A형) 보안 진행</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 주요 거점 권역 (Network) 섹션 -->
+    <section id="network" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-sm font-bold text-brand-600 tracking-wider uppercase">REGIONAL NETWORK</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">수도권 및 전국 핵심 산업벨트 네트워크</h2>
+                </div>
+                <p class="text-sm text-slate-500 max-w-md">각 권역별 전담 본부를 운영하여 현장 중심의 생생한 시세와 급매물 정보를 실시간으로 확보합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:border-brand-400 transition-colors">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 bg-brand-700 text-white text-xs font-bold rounded-lg">서해안 산업벨트</span>
+                        <span class="text-xs font-semibold text-slate-400">안산 · 시흥 · 인천</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">반월·시화·남동 국가산업단지</h3>
+                    <p class="text-sm text-slate-600">뿌리산업, 기계·금속, 도금·화학 등 특수 업종 허가 공장 및 대형 호이스트 공장 최다 보유 권역</p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:border-brand-400 transition-colors">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 bg-slate-800 text-white text-xs font-bold rounded-lg">경기 남부 벨트</span>
+                        <span class="text-xs font-semibold text-slate-400">화성 · 평택 · 오산</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">반도체·미래차 첨단 클러스터</h3>
+                    <p class="text-sm text-slate-600">동탄·향남·발안·포승 산업단지 및 신축 공장용지, 하이테크 제조시설 집중 관리 권역</p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:border-brand-400 transition-colors">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 bg-slate-800 text-white text-xs font-bold rounded-lg">동남부 물류 벨트</span>
+                        <span class="text-xs font-semibold text-slate-400">용인 · 이천 · 광주 · 안성</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">수도권 핵심 물류·유통 허브</h3>
+                    <p class="text-sm text-slate-600">영동·중부·제2경부고속도로 IC 인접 대형 상·저온 물류창고 및 유통센터 전문 권역</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 진행 절차 (Process) 섹션 -->
+    <section id="process" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sm font-bold text-brand-400 tracking-wider uppercase">WORK PROCESS</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">체계적인 4단계 원스톱 진행 프로세스</h2>
+                <p class="text-slate-400 text-sm sm:text-base">상담 접수부터 입주 후 사후관리까지 전담 매니저가 책임지고 동행합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-800/70 border border-slate-700 p-6 rounded-2xl relative">
+                    <span class="text-4xl font-black text-brand-500/30 absolute top-4 right-5">01</span>
+                    <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center font-bold mb-4">1</div>
+                    <h3 class="text-lg font-bold mb-2">업종·스펙 정밀 진단</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">희망 면적, 전력 용량, 호이스트, 인허가 요건 및 예산 범위를 심층 분석합니다.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700 p-6 rounded-2xl relative">
+                    <span class="text-4xl font-black text-brand-500/30 absolute top-4 right-5">02</span>
+                    <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center font-bold mb-4">2</div>
+                    <h3 class="text-lg font-bold mb-2">맞춤형 매물 브리핑</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">빅데이터 기반으로 선별된 핵심 실매물 비교 리포트를 제공하고 현장 투어를 진행합니다.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700 p-6 rounded-2xl relative">
+                    <span class="text-4xl font-black text-brand-500/30 absolute top-4 right-5">03</span>
+                    <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center font-bold mb-4">3</div>
+                    <h3 class="text-lg font-bold mb-2">권리분석 및 안전계약</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">건축물대장, 토지이용계획, 근저당 권리관계 검증 후 최적의 조건으로 계약을 체결합니다.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700 p-6 rounded-2xl relative">
+                    <span class="text-4xl font-black text-brand-500/30 absolute top-4 right-5">04</span>
+                    <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center font-bold mb-4">4</div>
+                    <h3 class="text-lg font-bold mb-2">자금·인허가 사후지원</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">시설자금 대출, 공장등록, 산업단지 입주계약 및 세무 안내까지 완벽히 마무리합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 무료 상담 및 매물 의뢰 (Contact) 섹션 -->
+    <section id="contact" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <!-- 좌측 연락처 정보 -->
+                <div class="lg:col-span-5 bg-brand-800 text-white p-8 sm:p-12 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 bg-brand-700 rounded-lg text-xs font-bold tracking-wider mb-4">CONTACT US</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug mb-4">
+                            지금 전문가에게<br>맞춤 매물을 의뢰하세요
+                        </h2>
+                        <p class="text-brand-100 text-sm leading-relaxed mb-8">
+                            홈페이지에 공개되지 않은 비공개 급매물과 알짜 임대 매물 정보를 담당 컨설턴트가 신속하게 안내해 드립니다.
+                        </p>
+
+                        <div class="space-y-5">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone-volume text-brand-300"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-200">대표 상담전화 (평일 09:00 ~ 18:30)</p>
+                                    <p class="text-xl font-extrabold tracking-tight mt-0.5">1588-0000 / 031-491-0000</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot text-brand-300"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-200">본사 소재지</p>
+                                    <p class="text-sm font-semibold mt-0.5">경기도 안산시 단원구 중앙대로 산업비즈니스센터 5층</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope text-brand-300"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-200">이메일 문의</p>
+                                    <p class="text-sm font-semibold mt-0.5">shimhs@naver.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-brand-700/80 text-xs text-brand-200">
+                        * 접수된 모든 기업 정보와 의뢰 내용은 철저히 비밀이 보장됩니다.
+                    </div>
+                </div>
+
+                <!-- 우측 상담 신청 폼 -->
+                <div class="lg:col-span-7 p-8 sm:p-12">
+                    <h3 class="text-xl font-bold text-slate-900 mb-6">빠른 매물 의뢰 · 상담 신청</h3>
+                    <form id="inquiry-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="company-name" class="block text-xs font-bold text-slate-700 mb-1.5">기업명 / 성함 <span class="text-red-500">*</span></label>
+                                <input type="text" id="company-name" required placeholder="예: (주)한국정밀 / 홍길동 대표" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="phone-number" class="block text-xs font-bold text-slate-700 mb-1.5">연락처 <span class="text-red-500">*</span></label>
+                                <input type="tel" id="phone-number" required placeholder="예: 010-1234-5678" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="inquiry-category" class="block text-xs font-bold text-slate-700 mb-1.5">의뢰 구분</label>
+                                <select id="inquiry-category" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-600">
+                                    <option value="매수/임차 희망">공장·창고 매수 / 임차 희망</option>
+                                    <option value="매도/임대 의뢰">보유 부동산 매도 / 임대 내놓기</option>
+                                    <option value="지식산업센터 분양">지식산업센터 분양·전매 상담</option>
+                                    <option value="공장용지/인허가">공장용지 개발 및 인허가 자문</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="desired-spec" class="block text-xs font-bold text-slate-700 mb-1.5">희망 지역 및 면적</label>
+                                <input type="text" id="desired-spec" placeholder="예: 안산 반월공단 200평대 임대" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="inquiry-detail" class="block text-xs font-bold text-slate-700 mb-1.5">상세 요청사항 (업종, 전력, 호이스트 등)</label>
+                            <textarea id="inquiry-detail" rows="4" placeholder="필요하신 동력(kW), 호이스트 톤수, 입주 희망 시기 등을 적어주시면 더욱 정확한 매물을 추천해 드립니다." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent"></textarea>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <input type="checkbox" id="privacy-agree" required checked class="w-4 h-4 text-brand-600 rounded border-slate-300 focus:ring-brand-500">
+                            <label for="privacy-agree" class="text-xs text-slate-600">상담 진행을 위한 개인정보 수집 및 이용에 동의합니다.</label>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl shadow-lg shadow-brand-700/20 transition-all text-base">
+                            무료 매물 상담 신청하기
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 bg-brand-600 rounded-xl flex items-center justify-center text-white">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <span class="text-lg font-extrabold text-white">공장통<span class="text-brand-400">닷컴</span></span>
+                </div>
+                <div class="flex flex-wrap gap-6 text-xs font-medium">
+                    <a href="#about" class="hover:text-white transition-colors">회사소개</a>
+                    <a href="#services" class="hover:text-white transition-colors">핵심서비스</a>
+                    <a href="#network" class="hover:text-white transition-colors">전국 네트워크</a>
+                    <a href="#contact" class="hover:text-white transition-colors">매물 의뢰</a>
+                </div>
+            </div>
+            <div class="pt-8 text-xs leading-relaxed space-y-1.5 text-slate-500">
+                <p><strong class="text-slate-300">(주)공장통닷컴</strong> | 대표: 심현석 | 사업자등록번호: 101-02-99983 | 중개법인등록번호: 41273-2018-00123</p>
+                <p>본사: 경기 안산시 단원구 만해로 205(성곡동645) 타원타크라3 A105호 | 대표전화: 031.380.0377 | 이메일: okfactory@gmail.com</p>
+                <p class="pt-2 text-slate-600">&copy; 2026 OKFACTORY.COM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 커스텀 알림 모달 (alert 대체용) -->
+    <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl transform transition-all text-center">
+            <div class="w-14 h-14 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 id="modal-title" class="text-xl font-extrabold text-slate-900 mb-2">상담 신청이 접수되었습니다</h3>
+            <p id="modal-message" class="text-sm text-slate-600 leading-relaxed mb-6">
+                담당 산업부동산 컨설턴트가 내용을 확인한 후 영업시간 기준 30분 이내에 연락드리겠습니다.
+            </p>
+            <button id="modal-close-btn" class="w-full py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl transition-colors">
+                확인
+            </button>
+        </div>
+    </div>
+
+    <!-- 인터랙션 스크립트 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. 모바일 메뉴 토글
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 모바일 메뉴 링크 클릭 시 메뉴 닫기
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. 커스텀 모달 제어 함수
+            const modal = document.getElementById('custom-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalMessage = document.getElementById('modal-message');
+            const modalCloseBtn = document.getElementById('modal-close-btn');
+
+            function showModal(title, message) {
+                modalTitle.textContent = title;
+                modalMessage.textContent = message;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+
+            modalCloseBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+
+            // 3. 히어로 섹션 빠른 매물 검색 -> 하단 상담 폼으로 조건 자동 반영
+            const quickSearchForm = document.getElementById('quick-search-form');
+            quickSearchForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const type = document.getElementById('search-type').value;
+                const region = document.getElementById('search-region').value;
+                const area = document.getElementById('search-area').value;
+
+                // 하단 의뢰 폼의 희망 지역 및 면적 입력란에 자동 기입
+                const desiredSpecInput = document.getElementById('desired-spec');
+                desiredSpecInput.value = `[${type}] ${region} / ${area}`;
+
+                // 상담 섹션으로 부드럽게 스크롤 이동 후 포커스
+                document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    document.getElementById('company-name').focus();
+                }, 600);
+            });
+
+            // 4. 상담 신청 폼 제출 처리
+            const inquiryForm = document.getElementById('inquiry-form');
+            inquiryForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const companyName = document.getElementById('company-name').value.trim();
+                showModal(
+                    `${companyName}님, 상담 신청이 완료되었습니다`,
+                    '선택하신 권역의 전담 산업부동산 컨설턴트가 맞춤형 실매물 리스트를 준비하여 신속히 연락드리겠습니다.'
+                );
+                inquiryForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
