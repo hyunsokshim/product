@@ -97,7 +97,7 @@
             <div class="max-w-3xl">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs sm:text-sm font-semibold mb-6">
                     <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
-                    <p style="color: #ffffff;">대한민국 산업용 부동산 데이터 플랫폼 1위</p>
+                    <p style="color: #fafbf9;">대한민국 산업용 부동산 데이터 플랫폼 1위</p>   
                 </div>
                 <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
                     공장과 창고를 연결하는<br>
@@ -414,8 +414,8 @@
                                     <i class="fa-solid fa-phone-volume text-brand-300"></i>
                                 </div>
                                 <div>
-                                    <p class="text-xs text-brand-200">대표 상담전화 (평일 09:00 ~ 18:30)</p>
-                                    <p class="text-xl font-extrabold tracking-tight mt-0.5">031.380.0377 / 010.6727.9999</p>
+                                    <p class="text-xs text-brand-200">대표 상담전화 (24시간 매물상담 가능)</p>
+                                    <p class="text-xl font-extrabold tracking-tight mt-0.5">031-380-0377 / 010-6727-9999</p>
                                 </div>
                             </div>
 
@@ -425,7 +425,7 @@
                                 </div>
                                 <div>
                                     <p class="text-xs text-brand-200">본사 소재지</p>
-                                    <p class="text-sm font-semibold mt-0.5">경기 안산시 단원구 만해로 205(성곡동645) 타원타크라3 A105호</p>
+                                    <p class="text-sm font-semibold mt-0.5">경기 안산시 단원구 만해로 205(성곡동 645) 타원타크라3 A105호</p>
                                 </div>
                             </div>
 
@@ -434,52 +434,63 @@
                                     <i class="fa-solid fa-envelope text-brand-300"></i>
                                 </div>
                                 <div>
-                                    <p class="text-xs text-brand-200">이메일 문의</p>
-                                    <p class="text-sm font-semibold mt-0.5">shimhs@naver.com</p>
+                                    <p class="text-xs text-brand-200">이메일 및 팩스 문의</p>
+                                    <p class="text-sm font-semibold mt-0.5">shimhs@naver.com (FAX: 0504-375-8270)</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div class="mt-10 pt-6 border-t border-brand-700/80 text-xs text-brand-200">
-                        * 접수된 모든 기업 정보와 의뢰 내용은 철저히 비밀이 보장됩니다.
+                        * 접수된 모든 기업 정보와 의뢰 내용은 철저히 비밀이 보장되며 담당자 이메일로 즉시 전송됩니다.
                     </div>
                 </div>
 
                 <!-- 우측 상담 신청 폼 -->
                 <div class="lg:col-span-7 p-8 sm:p-12">
-                    <h3 class="text-xl font-bold text-slate-900 mb-6">빠른 매물 의뢰 · 상담 신청</h3>
-                    <form id="inquiry-form" class="space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                        <h3 class="text-xl font-bold text-slate-900">빠른 매물 의뢰 · 상담 신청</h3>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span> 실시간 폼메일 전송 지원
+                        </span>
+                    </div>
+                    <form id="inquiry-form" action="https://formsubmit.co/ajax/shimhs@naver.com" method="POST" class="space-y-5">
+                        <!-- FormSubmit 설정용 숨김 필드 -->
+                        <input type="hidden" name="_subject" id="mail-subject" value="[공장통닷컴] 새로운 매물 의뢰 및 상담 신청이 접수되었습니다.">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="text" name="_honey" style="display:none">
+
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="company-name" class="block text-xs font-bold text-slate-700 mb-1.5">기업명 / 성함 <span class="text-red-500">*</span></label>
-                                <input type="text" id="company-name" required placeholder="예: (주)한국정밀 / 홍길동 대표" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                                <input type="text" id="company-name" name="기업명_및_성함" required placeholder="예: (주)한국정밀 / 홍길동 대표" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
                             </div>
                             <div>
                                 <label for="phone-number" class="block text-xs font-bold text-slate-700 mb-1.5">연락처 <span class="text-red-500">*</span></label>
-                                <input type="tel" id="phone-number" required placeholder="예: 010-1234-5678" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                                <input type="tel" id="phone-number" name="연락처" required placeholder="예: 010-1234-5678" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="inquiry-category" class="block text-xs font-bold text-slate-700 mb-1.5">의뢰 구분</label>
-                                <select id="inquiry-category" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-600">
-                                    <option value="매수/임차 희망">공장·창고 매수 / 임차 희망</option>
-                                    <option value="매도/임대 의뢰">보유 부동산 매도 / 임대 내놓기</option>
-                                    <option value="지식산업센터 분양">지식산업센터 분양·전매 상담</option>
-                                    <option value="공장용지/인허가">공장용지 개발 및 인허가 자문</option>
+                                <select id="inquiry-category" name="의뢰구분" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-600">
+                                    <option value="공장·창고 매수 / 임차 희망">공장·창고 매수 / 임차 희망</option>
+                                    <option value="보유 부동산 매도 / 임대 내놓기">보유 부동산 매도 / 임대 내놓기</option>
+                                    <option value="지식산업센터 분양·전매 상담">지식산업센터 분양·전매 상담</option>
+                                    <option value="공장용지 개발 및 인허가 자문">공장용지 개발 및 인허가 자문</option>
                                 </select>
                             </div>
                             <div>
                                 <label for="desired-spec" class="block text-xs font-bold text-slate-700 mb-1.5">희망 지역 및 면적</label>
-                                <input type="text" id="desired-spec" placeholder="예: 안산 반월공단 200평대 임대" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
+                                <input type="text" id="desired-spec" name="희망지역_및_면적" placeholder="예: 안산 반월공단 200평대 임대" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent">
                             </div>
                         </div>
 
                         <div>
                             <label for="inquiry-detail" class="block text-xs font-bold text-slate-700 mb-1.5">상세 요청사항 (업종, 전력, 호이스트 등)</label>
-                            <textarea id="inquiry-detail" rows="4" placeholder="필요하신 동력(kW), 호이스트 톤수, 입주 희망 시기 등을 적어주시면 더욱 정확한 매물을 추천해 드립니다." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent"></textarea>
+                            <textarea id="inquiry-detail" name="상세요청사항" rows="4" placeholder="필요하신 동력(kW), 호이스트 톤수, 입주 희망 시기 등을 적어주시면 더욱 정확한 매물을 추천해 드립니다." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-transparent"></textarea>
                         </div>
 
                         <div class="flex items-center gap-2">
@@ -487,8 +498,9 @@
                             <label for="privacy-agree" class="text-xs text-slate-600">상담 진행을 위한 개인정보 수집 및 이용에 동의합니다.</label>
                         </div>
 
-                        <button type="submit" class="w-full py-4 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl shadow-lg shadow-brand-700/20 transition-all text-base">
-                            무료 매물 상담 신청하기
+                        <button type="submit" id="submit-btn" class="w-full py-4 bg-brand-700 hover:bg-brand-800 disabled:bg-slate-400 text-white font-bold rounded-xl shadow-lg shadow-brand-700/20 transition-all text-base flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span id="submit-btn-text">무료 매물 상담 신청하기</span>
                         </button>
                     </form>
                 </div>
@@ -514,30 +526,42 @@
                 </div>
             </div>
             <div class="pt-8 text-xs leading-relaxed space-y-1.5 text-slate-500">
-                <p><strong class="text-slate-300">(주)공장통닷컴</strong> | 대표: 심현석 | 사업자등록번호: 101-02-99983 | 중개법인등록번호: 41273-2018-00123</p>
-                <p>본사: 경기 안산시 단원구 만해로 205(성곡동645) 타원타크라3 A105호 | 대표전화: 031.380.0377 | 이메일: okfactory@gmail.com</p>
-                <p class="pt-2 text-slate-600">&copy; 2026 OKFACTORY.COM. All rights reserved.</p>
+                <p><strong class="text-slate-300">공장통닷컴부동산중개사무소</strong> | 대표자: 심현석 | 사업자등록번호: 101-02-99983 | 중개업등록번호: 41273-2018-00123</p>
+                <p>본사: 경기 안산시 단원구 만해로 205(성곡동 645) 타원타크라3 A105호 | 대표전화: 031-380-0377 / 010-6727-9999 | FAX: 0504-375-8270 | 이메일: shimhs@naver.com</p>
+                <p class="pt-2 text-slate-600">&copy; 2026 GongJangTong.Com Realtor. Since 2006. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- 커스텀 알림 모달 (alert 대체용) -->
+    <!-- 커스텀 알림 모달 (alert 대체 및 이메일 직접 발송/복사 지원) -->
     <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl transform transition-all text-center">
-            <div class="w-14 h-14 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto mb-4 text-2xl">
-                <i class="fa-solid fa-check"></i>
+            <div id="modal-icon-wrap" class="w-14 h-14 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i id="modal-icon" class="fa-solid fa-check"></i>
             </div>
             <h3 id="modal-title" class="text-xl font-extrabold text-slate-900 mb-2">상담 신청이 접수되었습니다</h3>
-            <p id="modal-message" class="text-sm text-slate-600 leading-relaxed mb-6">
-                담당 산업부동산 컨설턴트가 내용을 확인한 후 영업시간 기준 30분 이내에 연락드리겠습니다.
+            <p id="modal-message" class="text-sm text-slate-600 leading-relaxed mb-5">
+                담당 산업부동산 컨설턴트가 내용을 확인한 후 신속히 연락드리겠습니다.
             </p>
+            <!-- 백업/직접 발송 옵션 영역 -->
+            <div id="modal-extra-actions" class="hidden mb-5 p-3.5 bg-slate-50 rounded-xl border border-slate-200 text-left space-y-2.5">
+                <p class="text-xs font-semibold text-slate-600">메일 클라이언트 직접 발송 또는 내용 복사:</p>
+                <div class="flex gap-2">
+                    <a id="mailto-fallback-link" href="#" class="flex-1 py-2 px-3 bg-white hover:bg-slate-100 border border-slate-300 rounded-lg text-xs font-bold text-slate-700 text-center transition-colors">
+                        <i class="fa-solid fa-envelope mr-1 text-brand-600"></i> 메일앱 열기
+                    </a>
+                    <button type="button" id="copy-inquiry-btn" class="flex-1 py-2 px-3 bg-white hover:bg-slate-100 border border-slate-300 rounded-lg text-xs font-bold text-slate-700 transition-colors">
+                        <i class="fa-regular fa-copy mr-1 text-brand-600"></i> 신청내용 복사
+                    </button>
+                </div>
+            </div>
             <button id="modal-close-btn" class="w-full py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl transition-colors">
                 확인
             </button>
         </div>
     </div>
 
-    <!-- 인터랙션 스크립트 -->
+    <!-- 인터랙션 및 실제 폼메일 발송 스크립트 -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             // 1. 모바일 메뉴 토글
@@ -548,7 +572,6 @@
                 mobileMenu.classList.toggle('hidden');
             });
 
-            // 모바일 메뉴 링크 클릭 시 메뉴 닫기
             mobileMenu.querySelectorAll('a').forEach(link => {
                 link.addEventListener('click', () => {
                     mobileMenu.classList.add('hidden');
@@ -557,13 +580,37 @@
 
             // 2. 커스텀 모달 제어 함수
             const modal = document.getElementById('custom-modal');
+            const modalIconWrap = document.getElementById('modal-icon-wrap');
+            const modalIcon = document.getElementById('modal-icon');
             const modalTitle = document.getElementById('modal-title');
             const modalMessage = document.getElementById('modal-message');
+            const modalExtraActions = document.getElementById('modal-extra-actions');
+            const mailtoFallbackLink = document.getElementById('mailto-fallback-link');
+            const copyInquiryBtn = document.getElementById('copy-inquiry-btn');
             const modalCloseBtn = document.getElementById('modal-close-btn');
 
-            function showModal(title, message) {
+            let lastSummaryText = '';
+
+            function showModal({ title, message, isSuccess = true, mailtoHref = '', summaryText = '' }) {
                 modalTitle.textContent = title;
                 modalMessage.textContent = message;
+                lastSummaryText = summaryText;
+
+                if (isSuccess) {
+                    modalIconWrap.className = 'w-14 h-14 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto mb-4 text-2xl';
+                    modalIcon.className = 'fa-solid fa-check';
+                } else {
+                    modalIconWrap.className = 'w-14 h-14 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4 text-2xl';
+                    modalIcon.className = 'fa-solid fa-envelope-open-text';
+                }
+
+                if (mailtoHref || summaryText) {
+                    modalExtraActions.classList.remove('hidden');
+                    if (mailtoHref) mailtoFallbackLink.href = mailtoHref;
+                } else {
+                    modalExtraActions.classList.add('hidden');
+                }
+
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
             }
@@ -571,6 +618,25 @@
             modalCloseBtn.addEventListener('click', () => {
                 modal.classList.add('hidden');
                 modal.classList.remove('flex');
+            });
+
+            // 클립보드 복사 기능 (iFrame 호환 execCommand 사용)
+            copyInquiryBtn.addEventListener('click', () => {
+                if (!lastSummaryText) return;
+                const tempTextarea = document.createElement('textarea');
+                tempTextarea.value = lastSummaryText;
+                document.body.appendChild(tempTextarea);
+                tempTextarea.select();
+                try {
+                    document.execCommand('copy');
+                    copyInquiryBtn.innerHTML = '<i class="fa-solid fa-check mr-1 text-green-600"></i> 복사 완료!';
+                    setTimeout(() => {
+                        copyInquiryBtn.innerHTML = '<i class="fa-regular fa-copy mr-1 text-brand-600"></i> 신청내용 복사';
+                    }, 2000);
+                } catch (err) {
+                    console.error('복사 실패:', err);
+                }
+                document.body.removeChild(tempTextarea);
             });
 
             // 3. 히어로 섹션 빠른 매물 검색 -> 하단 상담 폼으로 조건 자동 반영
@@ -581,27 +647,81 @@
                 const region = document.getElementById('search-region').value;
                 const area = document.getElementById('search-area').value;
 
-                // 하단 의뢰 폼의 희망 지역 및 면적 입력란에 자동 기입
                 const desiredSpecInput = document.getElementById('desired-spec');
                 desiredSpecInput.value = `[${type}] ${region} / ${area}`;
 
-                // 상담 섹션으로 부드럽게 스크롤 이동 후 포커스
                 document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
                 setTimeout(() => {
                     document.getElementById('company-name').focus();
                 }, 600);
             });
 
-            // 4. 상담 신청 폼 제출 처리
+            // 4. 실제 이메일 발송(FormSubmit AJAX API + mailto 백업) 처리
             const inquiryForm = document.getElementById('inquiry-form');
-            inquiryForm.addEventListener('submit', (e) => {
+            const submitBtn = document.getElementById('submit-btn');
+            const submitBtnText = document.getElementById('submit-btn-text');
+
+            inquiryForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
+
                 const companyName = document.getElementById('company-name').value.trim();
-                showModal(
-                    `${companyName}님, 상담 신청이 완료되었습니다`,
-                    '선택하신 권역의 전담 산업부동산 컨설턴트가 맞춤형 실매물 리스트를 준비하여 신속히 연락드리겠습니다.'
-                );
-                inquiryForm.reset();
+                const phoneNumber = document.getElementById('phone-number').value.trim();
+                const category = document.getElementById('inquiry-category').value;
+                const desiredSpec = document.getElementById('desired-spec').value.trim() || '미입력';
+                const detail = document.getElementById('inquiry-detail').value.trim() || '미입력';
+
+                // 메일 제목 동적 업데이트
+                const subjectText = `[공장통닷컴 매물의뢰] ${companyName} (${category})`;
+                document.getElementById('mail-subject').value = subjectText;
+
+                // 요약 텍스트 및 mailto 링크 생성
+                const summaryText = `[공장통닷컴 상담신청 내역]\n- 기업명/성함: ${companyName}\n- 연락처: ${phoneNumber}\n- 의뢰구분: ${category}\n- 희망지역/면적: ${desiredSpec}\n- 상세요청사항: ${detail}`;
+                const mailtoHref = `mailto:shimhs@naver.com?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(summaryText)}`;
+
+                // 버튼 로딩 상태 전환
+                submitBtn.disabled = true;
+                submitBtnText.textContent = '폼메일을 전송하고 있습니다...';
+
+                try {
+                    const formData = new FormData(inquiryForm);
+                    const response = await fetch('https://formsubmit.co/ajax/shimhs@naver.com', {
+                        method: 'POST',
+                        headers: {
+                            'Accept': 'application/json'
+                        },
+                        body: formData
+                    });
+
+                    if (!response.ok) {
+                        throw new Error('서버 응답 오류');
+                    }
+
+                    const result = await response.json();
+                    if (result.success === 'true' || result.success === true) {
+                        showModal({
+                            title: `${companyName}님, 폼메일이 정상 발송되었습니다`,
+                            message: '공장통닷컴 담당자 이메일(shimhs@naver.com)로 의뢰 내용이 즉시 전송되었습니다. 확인 후 신속히 연락드리겠습니다.',
+                            isSuccess: true,
+                            mailtoHref,
+                            summaryText
+                        });
+                        inquiryForm.reset();
+                    } else {
+                        throw new Error('전송 실패');
+                    }
+                } catch (error) {
+                    // 로컬 파일(file://) 실행 또는 네트워크 제한 시 mailto 및 복사 옵션 즉시 안내
+                    showModal({
+                        title: '직접 메일 발송 안내',
+                        message: '현재 브라우저 환경(로컬 파일 실행 등)에서 자동 서버 전송이 제한되었습니다. 아래 [메일앱 열기] 버튼을 누르시거나 내용을 복사해 shimhs@naver.com으로 보내주세요.',
+                        isSuccess: false,
+                        mailtoHref,
+                        summaryText
+                    });
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtnText.textContent = '무료 매물 상담 신청하기';
+                }
             });
         });
     </script>
